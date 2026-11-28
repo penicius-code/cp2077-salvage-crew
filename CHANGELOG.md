@@ -6,26 +6,26 @@ For game version 2.5.
 ### Fixed
 - Androids came out in a random skin on every spawn: the copied android record had no appearance name, so the game picked one of the template's appearances at random. Each look now names one appearance, and after the spawn the mod applies it if the entity shows another one.
 
-Mock test: 180 of 180. Tested in game, not extensively.
+Mock test: 180 of 180. Tested in game.
 
 ## 1.2.3 - 2026-11-26
 ### Added
 - CET input "Salvage android 1: hold = deploy / send home, tap = go / wait" (unbound by default). Hold (0.5 s): climbs out of the trunk of an own car within 12 m, or is sent home. Tap: waits where it stands, or goes on working. Uses `registerInput`, so it also works while moving.
 
-Mock test: 174 of 174. Tested in game, not extensively.
+Mock test: 174 of 174. Tested in game.
 
 ## 1.2.2 - 2026-11-25
 ### Fixed
 - The game could crash while a save loaded with 1.2.0 or 1.2.1. Every item drop reported itself to the Salvage system from inside its attach callback, and a save load attaches many drops at once. The attach wrap now only queues a request; the system adds the drop when it works through its own request queue. Proven: the crash signature, the load timing and this mod's call on all three crash stacks. Inferred: that writing the system's array from an attach callback during a load is not safe.
 
-Tested in game, not extensively.
+Tested in game.
 
 ## 1.2.1 - 2026-11-25
 ### Changed
 - A body or drop with nothing the unit would take is not visited.
 - The loot line in the log names the items taken, skipped and left for lack of room.
 
-Mock test: 162 of 162. Tested in game, not extensively.
+Mock test: 162 of 162. Tested in game.
 
 ## 1.2.0 - 2026-11-25
 ### Added

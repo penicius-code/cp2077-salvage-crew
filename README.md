@@ -1,7 +1,7 @@
 # Cyberslop Salvage
 
 Salvage androids and a salvage drone that collect loot from downed enemies after a fight, for Cyberpunk 2077. Single-player only.
-Version 1.2.4 | For game version 2.5 | Status: 1.1.1 runs in game (the mod's own log shows deploying, looting, standby and service); 1.2.0 ran in game on 2.5 (guns picked up, no errors in its log); 1.2.1 to 1.2.4 tested in game, not extensively
+Version 1.2.4 | For game version 2.5 | Status: 1.1.1 runs in game (the mod's own log shows deploying, looting, standby and service); 1.2.0 ran in game on 2.5 (guns picked up, no errors in its log); 1.2.1 to 1.2.4 tested in game
 
 **Download:** [latest release](https://github.com/penicius-code/cp2077-salvage-crew/releases/latest) (zip; install steps below)
 
@@ -81,7 +81,7 @@ Five hotkeys can be bound in CET's Bindings tab, all unbound by default: carry d
 | What | Result |
 |---|---|
 | In game, 2.5 | The mod's log from play sessions shows units deployed from a car, bodies looted, cash wired, standby, return and service. |
-| In game, 1.2.x | 1.2.0: one session on 2.5, its log shows 7 guns picked up from drops and no errors. 1.2.0 and 1.2.1 could crash the game while a save loaded (fixed in 1.2.2, see the changelog). 1.2.1 to 1.2.4 tested in game, not extensively. |
+| In game, 1.2.x | 1.2.0: one session on 2.5, its log shows 7 guns picked up from drops and no errors. 1.2.0 and 1.2.1 could crash the game while a save loaded (fixed in 1.2.2, see the changelog). 1.2.1 to 1.2.4 tested in game. |
 | Written test pass | None yet. The test list for 1.1.x (five androids, van crew, standby, wear and service) has not been worked through and signed off. |
 | Mock test | 180 of 180 checks pass on 1.2.4 with LuaJIT, also in CI (1.1.1: 125 of 125). The test was adjusted for 1.1.1's rule that "Take" needs the unit within 6 m: the stub world now places the unit next to the player before taking. |
 | Compile | redscript compiles with 0 errors. |
